@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.sdmnx.signalstyle"
+    android:versionCode="65"
+    android:versionName="2.61">
+
+    <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="36" />
+
+    <application
+        android:label="鍫嗗彔淇″彿"
+        android:hasCode="true"
+        android:allowBackup="false">
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="true"
+            android:label="鍫嗗彔淇″彿">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name=".ConfigProvider"
+            android:authorities="com.sdmnx.signalstyle.config"
+            android:exported="true" />
+
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+        <meta-data
+            android:name="xposeddescription"
+            android:value="鍫嗗彔淇″彿锛氱珫鏉?涓诲崱銆佸渾鐐?鍓崱锛屽彲璋?5G 鏂囧瓧銆佺澶翠笌淇″彿杈硅窛" />
+        <meta-data
+            android:name="xposedminversion"
+            android:value="93" />
+    </application>
+</manifest>
