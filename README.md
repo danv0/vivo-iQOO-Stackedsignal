@@ -68,7 +68,3 @@ powershell -ExecutionPolicy Bypass -File scripts\build.ps1 -Sdk "C:\Android\Sdk"
 
 - 不联网、不收集任何数据、不读取通讯录/位置/存储
 - root 只用于「一键重启系统界面」（`kill` SystemUI 进程），没有其他用途
-
-## License
-
-MIT
